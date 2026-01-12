@@ -1,0 +1,13 @@
+{
+  "manifest_version": 3,
+  "name": "Opera Extension Health Monitor",
+  "version": "0.1.0",
+  "description": "Monitors installed extensions and alerts if they are removed from the Opera Add-ons Store.",
+  "permissions": ["management", "alarms", "notifications"],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "icons": {
+    "128": "icon.png"
+  }
+}
